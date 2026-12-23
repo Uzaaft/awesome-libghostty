@@ -157,7 +157,7 @@ A curated list of awesome projects, tools, and resources built with or for libgh
 - [Termside](https://termside.com) - A native macOS command center for AI coding agents and terminals, with a project sidebar, persistent sessions, and completion alerts, built on libghostty.
 - [tuidoscope](https://github.com/shuv1337/tuidoscope) - A terminal multiplexer for TUI apps with tab sidebar, fuzzy command palette, session persistence, and vim-style navigation, built with OpenTUI, SolidJS, and libghostty.
 - [Vertty](https://github.com/SunRunAway/vertty) - A native macOS terminal for agents with project-based tabs, iOS remote access, and scheduled tasks, built on libghostty.
-- [VolkTerm](https://github.com/volkoffio/volkterm) - A closed source native macOS terminal for running coding agents side by side in tiles, with per-session status and a full control API.
+- [VolkTerm](https://volkterm.volkoff.io) - A closed source native macOS terminal for running coding agents side by side in tiles, with per-session status and a full control API.
 - [witty](https://github.com/milesxu/witty) - AI-powered terminal emulator built with Python, Qt6, and Rust.
 - [YEN](https://yen.chat) - Terminal-first IDE with native speech-to-text, stylish themes, and custom notifications.
 - [Zentty](https://github.com/dedene/zentty) - A native macOS terminal for agentic development with vertical tabs, hyprland/niri-style worklanes, notifications, and an agent-aware sidebar.
