@@ -23,7 +23,7 @@ A curated list of awesome projects, tools, and resources built with or for libgh
 - [ghostty-opentui](https://github.com/remorses/ghostty-opentui) - A fast ANSI/VT terminal parser powered by libghostty-vt, with JSON output, plain text stripping, and a TUI viewer built on OpenTUI.
 - [GhosttyKit](https://github.com/briannadoubt/GhosttyKit) - SwiftPM wrapper around Ghostty's macOS libghostty XCFramework.
 - [go-libghostty](https://github.com/mitchellh/go-libghostty) - Go bindings for libghostty-vt with cgo, static linking by default.
-- [gtkghostty](https://github.com/mfat/gtkghostty) - Cross-platform GTK4 terminal widget backed by libghostty-vt, with a C API, GObject Introspection, and support for local processes or application-supplied byte streams.
+- [gtkghostty](https://github.com/mfat/gtkghostty) - GTK 4 terminal widget on libghostty-vt, for C, Python and any GObject language. Linux, macOS and Windows.
 - [libghostty-cpp](https://github.com/Uzaaft/libghostty-cpp) - C++ bindings for libghostty-vt.
 - [libghostty-dart](https://github.com/elias8/libghostty) - Dart FFI bindings to libghostty-vt for building terminal emulators in Flutter.
 - [libghostty-mbt](https://github.com/mizchi/libghostty-mbt) - MoonBit bindings for libghostty.
