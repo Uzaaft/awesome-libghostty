@@ -69,6 +69,7 @@ A curated list of awesome projects, tools, and resources built with or for libgh
 - [Husk](https://github.com/dindin12138/Husk) - A lightweight, daemon-based Wayland terminal written in C++ and powered by libghostty.
 - [it-shell3](https://github.com/powdream-org/it-shell3) - Terminal multiplexer with first-class CJK input support, built on libghostty.
 - [justty](https://github.com/0x96f/justty) - A simple native macOS terminal built with Swift and libghostty.
+- [Kestry](https://tangled.org/benmask.com/kestry) - A native macOS and iPhone multiplexer built on libghostty and Metal, with terminals and scriptable native UI views side by side.
 - [Kwi](https://invent.kde.org/utilities/kwi) - KDE's frontend, providing a terminal app and embeddable components for KDE/Qt apps.
 - [Lux](https://github.com/Vib0/lux-tty) - SSH terminal for Windows, macOS and Linux with SFTP, RDP, VNC and X11 built in, powered by libghostty-vt.
 - [macterm](https://github.com/thdxg/macterm) - A lightweight, native terminal for macOS built with SwiftUI and libghostty.
